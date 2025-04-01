@@ -42,7 +42,7 @@ We have a camera (Red), a focus object (Blue), a foreground (Green) and a backgr
 
 ![Scenes_07](https://github.com/user-attachments/assets/9d08b011-d6c8-44f6-b237-1407522c8409)
 
-### Split Settings
+## View Layers panel
 
 Use this option in case of wrong domain (Geometry Nodes objects are not affected by this option). Select an object that had been already process, and you will be able to change its domain type.
 
