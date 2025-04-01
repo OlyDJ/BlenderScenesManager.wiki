@@ -68,13 +68,13 @@ This is the scene without Culling:
 
 And this is with Culling enabled:
 
-![TLR_Doc_10](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/3062ac85-c045-4f3b-9b3a-59c40b949de0)
+![ViewLayers_05](https://github.com/user-attachments/assets/4692cd9d-a41d-44c8-a212-64874a07d19e)
 
 Just a moment after enabling Culling you will get smooth Blender interface (Depending on the project size, of course).
 
 We can now adjust the camera side width, the front side width, the location and the scale of the mask. And again, fully animatable, so if Camera and Focus are animated, Background and Foreground areas will change.
 
-![TLR_Doc_11](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/10fb19e6-0896-49e1-8035-284c1e22e8d5)
+![Collections_01](https://github.com/user-attachments/assets/23961c68-08c4-42f9-88b6-c6c236e8ef54)
 
 ## View Layers
 
@@ -84,13 +84,12 @@ Otherwise, after pressing "Just use View Layers" button TLR will create a new co
 
 (Note that in this tutorial I've used "Split Objects", if not, "TLR" and "TLR - Split Objects" panels will not be visible.
 
-![TLR_Doc_12](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/b5e2b1af-f2ac-4a81-876c-9875e67a5d51)
 
 View Layers settings now are visible, and we can start working with layers. 
 
 First we have "Create View Layer from collection" (or objects) button. If you select a collection or an object (the clouds for example), this option will create a new View Layer with its name.
 
-![TLR_Doc_13](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/da1c2a22-ac40-426c-9668-a73edeb92b94)
+![Collections_02](https://github.com/user-attachments/assets/d7ab4c15-ccee-44e5-856d-fbaf51c5be86)
 
 Next we have the View Layers list. We can filter TLR layers with "Show only TLR layers" button. All the items have buttons to "Exclude", "Open" and "Remove" ("Open" and "Remove" are only visible if the item is selected).
 
