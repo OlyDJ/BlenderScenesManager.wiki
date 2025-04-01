@@ -12,55 +12,59 @@ Once BSM is started, it will show Scenes, View Layers, Collections and Extras pa
 
 ## Scenes Panel
 
-![Captura de pantalla 2025-04-01 a las 9 29 29](https://github.com/user-attachments/assets/051c1fcc-6eb7-4348-9bdd-caea3f8f006e)
+![Scenes_01](https://github.com/user-attachments/assets/b44b082f-e47b-4287-b03f-cb7ef11b1d63)
 
 "Clean unused data" does exactly that. For objects with Geometry Nodes, and with Instances On Points node/s in the root of the node tree, use Smart Geo Nodes option (Instead of deleting geometry, it will prevent to create that instances)
 
-![Captura de pantalla 2025-04-01 a las 9 29 37](https://github.com/user-attachments/assets/02dd55b5-0d9a-4802-b2dc-5b1148dd5642)
+![Scenes_02](https://github.com/user-attachments/assets/c8db3c05-64f1-4bf1-a4b8-7e1f7277d2ea)
 
 Now select the objects or a collection you want to split (for this example I will choose a collection), and press "Process selected collection".
 
-![TLR_Doc_03](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/3b90539b-c7eb-469c-b8a4-d6faf8a8717f)
+![Scenes_03](https://github.com/user-attachments/assets/447cf55e-095b-41be-8782-13b74c3b966e)
 
 As you can see, selected collection had been disabled, and TLR has created a new collection. Inside of it, there are 4 objects (TLR internal objects) and 3 collections (Background, Focus and Foreground). Inside all of them, we find the selected collection.
 
 Now I select another collection that contains objects with Geometry Nodes, and "Instances on Points" node in the root of the node tree. 
 
+![Scenes_04](https://github.com/user-attachments/assets/d9422e8b-e444-4a24-bf1b-8a53cfe491c8)
+
 You can process any type of object at the same time, TLR will process each object with its own method. But always try to keep your scene organized, is key!
 
-![TLR_Doc_04](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/6ac28ae8-0c8c-4747-a62d-0e4ec40f2a8b)
+![Scenes_05](https://github.com/user-attachments/assets/32f3335a-fc45-4817-a040-09df4fc9701e)
 
 On the first "Split Objects" process, you will see some new panels (Split, Foreground, Focus and Culling settings). 
 
 This is basically what is happening right now:
 
-![TLR_Doc_07](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/4ff2f529-ae7e-4275-9f40-281c6222af4c)
+![Scenes_06](https://github.com/user-attachments/assets/1cee7df3-7cb5-476e-b2f5-c13faf039c9c)
 
 We have a camera (Red), a focus object (Blue), a foreground (Green) and a background (Purple). The foreground is connected to the camera and to the focus, so it will grown or screw based on the distance between them along the animation.
+
+![Scenes_07](https://github.com/user-attachments/assets/9d08b011-d6c8-44f6-b237-1407522c8409)
 
 ### Split Settings
 
 Use this option in case of wrong domain (Geometry Nodes objects are not affected by this option). Select an object that had been already process, and you will be able to change its domain type.
 
-![TLR_Doc_05](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/62dbaae0-6159-4143-8eab-e55acacfd0b2)
+![ViewLayers_01](https://github.com/user-attachments/assets/7a0d533b-3b0c-4683-a63d-37a2cc1bfd41)
 
 ### Foreground Settings
 
 We can scale "Foreground Width" area to fit our needs on each camera by animating this setting. There is a internal object placed 50m under the camera (Mask_Foreground), TLR detects our processed objects with it. If one of them has 60m, it could interfere and the split would be wrong. Use "Location Z" option if you see wrong behavior on Foreground/Background areas. 
 
-![TLR_Doc_06](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/f0951a91-7dd5-4e08-8dfd-614296565605)
+![ViewLayers_02](https://github.com/user-attachments/assets/7990755d-26f1-4d3a-8cd6-aa0147f8dc3a)
 
 ### Focus Settings
 
 Change Focus location X and Y, and scale X and Y. Both Z values have same purpose as in Foreground Settings. This options are animatable too, so we can adapt Focus on each camera. 
 
-![TLR_Doc_08](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/00649f16-b181-4c6f-b558-be66181035ef)
+![ViewLayers_03](https://github.com/user-attachments/assets/4a1cedbe-f87c-43f1-b5be-e474bc045789)
 
 ### Culling Settings
 
 This is the scene without Culling:
 
-![TLR_Doc_09](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/7b46e0c7-a992-4bff-82e7-679ad801267e)
+![ViewLayers_04](https://github.com/user-attachments/assets/fdff7571-4f9a-47bd-a2e3-c1260158fceb)
 
 And this is with Culling enabled:
 
