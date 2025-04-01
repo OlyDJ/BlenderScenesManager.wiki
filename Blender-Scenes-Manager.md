@@ -38,15 +38,14 @@ Short Tutorial - Auto-compose EXR Multilayer files: https://youtube.com/shorts/k
 
 ### Guides and Info
 
-- [How to use this add-on](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-addon)
-- [How to install this add-on - v1.3](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-add%E2%80%90on-v1.3)
-- [How to install this add-on (Outdated)](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-install-this-addon)
+- [How to use this add-on](https://github.com/OlyDJ/BlenderScenesManager/wiki/How-to-use-this-addon)
+- [How to install this add-on](https://github.com/OlyDJ/BlenderScenesManager/wiki/How-to-install-this-addon)
 
 ### Changelog
 
-- [Changelog](https://github.com/OlyDJ/ThreeLayerRendering/wiki/Changelog)
+- [Changelog](https://github.com/OlyDJ/BlenderScenesManager/wiki/Changelog)
 
 ### Troubleshooting
 
-- [Most asked question](https://github.com/OlyDJ/ThreeLayerRendering/wiki/Most-asked-questions)
+- [Most asked question](https://github.com/OlyDJ/BlenderScenesManager/wiki/Troubleshooting)
 
