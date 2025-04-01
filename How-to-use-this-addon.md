@@ -1,21 +1,22 @@
+# Blender Scenes Manager tutorial
 
 You must select Focus object and camera (or leave it blank and active camera will be used instead), if you are going to split objects. After splitting, you will be able to use View Layers interface. Otherwise press "Just use View Layers" button (Note that you will not be able to Split Objects later).
 
-![TLR_Doc_00](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/3d53ca28-4a57-46f8-9eed-75121e306a90)
+![Captura de pantalla 2025-04-01 a las 9 28 35](https://github.com/user-attachments/assets/9f2b4715-8b79-4dde-b096-340e240dd4af)
 
-If you just want to use View Layers interface skip "Split Objects" section: [View Layers](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-add%E2%80%90on-v1.3#view-layers)
+## Starting BSM interface
 
-Or if you just want to auto-compose EXR files skip "Split Objects" and "View Layers" sections: [Composition Nodes](https://github.com/OlyDJ/ThreeLayerRendering/wiki/How-to-use-this-add%E2%80%90on-v1.3#create-composition-node)
+![Captura de pantalla 2025-04-01 a las 9 28 51](https://github.com/user-attachments/assets/b1bfe3e9-7cf5-4f26-8be9-45da0d4c1a5c)
 
-## Split Objects
+Once BSM is started, it will show Scenes, View Layers, Collections and Extras panels.
 
-![TLR_Doc_01](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/a236fe21-31f0-4f0a-aca5-ac811ea0fbed)
+## Scenes Panel
 
-Once focus is selected, Split Objects panel will be visible, and View Layers will temporarily disappear (don't worry, it will be available after first Split Objects process). 
-
-![TLR_Doc_02](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/c7c9ec34-9f59-4e0a-b1c0-320c087f5b99)
+![Captura de pantalla 2025-04-01 a las 9 29 29](https://github.com/user-attachments/assets/051c1fcc-6eb7-4348-9bdd-caea3f8f006e)
 
 "Clean unused data" does exactly that. For objects with Geometry Nodes, and with Instances On Points node/s in the root of the node tree, use Smart Geo Nodes option (Instead of deleting geometry, it will prevent to create that instances)
+
+![Captura de pantalla 2025-04-01 a las 9 29 37](https://github.com/user-attachments/assets/02dd55b5-0d9a-4802-b2dc-5b1148dd5642)
 
 Now select the objects or a collection you want to split (for this example I will choose a collection), and press "Process selected collection".
 
