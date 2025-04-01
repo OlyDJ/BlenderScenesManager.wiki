@@ -17,8 +17,7 @@ Support for Blender 4 +
 - Create new View Layer for selected objects or active collection with just one click (recursive collections included).
 - Change View Layer passes directly from another View Layer, or even from another Scene.
 - Change Exclude, Hide In Viewport/Render, Holdout and Only Indirect of any collection directly from another View Layer or Scene.
-- Automatic Composition Node from scene.  and mix all layers and passes in the given order inside of it. 
-- Automatic Composition Node from EXR files. YES!!! Select a MultiLayer EXR file, set correct order for layers, and save a lot of time creating a composition node group, by pressing just one button.
+- Automatic Composition Node from EXR files. Select a MultiLayer EXR file, set correct order for layers, BSM will mix all layers and passes in the given order. Save a lot of time creating a composition node group, by pressing just one button.
 
 Enjoy it!!!
 
