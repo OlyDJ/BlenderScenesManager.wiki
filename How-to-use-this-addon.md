@@ -75,11 +75,17 @@ At the right of each item there are some buttons.
 - The second one (View Layer icon) will open that View Layer (like when you switch from one to another on Blender).
 - The third one (Cancel icon) will remove that View Layer, after confirmation.
 
-This is the scene without Culling:
-
 ![ViewLayers_04](https://github.com/user-attachments/assets/fdff7571-4f9a-47bd-a2e3-c1260158fceb)
 
-And this is with Culling enabled:
+At the right of the list you will find buttons to create View Layers (in order):
+
+- Create new View Layer. It will show a list in which you can select to create:
+    - New view layer, with all collections enabled.
+    - New view layer with selected View Layer settings (selected View Layer, not current View Layer).
+    - Blank view layer, with all collections disabled.
+    - New from object/collection, which will be named as the first selected object or collection. Also gives the option to set those objects/collections as Holdout or Indirect Only.
+- Move View Layer one item up.
+- Move View Layer one item down.
 
 ![ViewLayers_05](https://github.com/user-attachments/assets/4692cd9d-a41d-44c8-a212-64874a07d19e)
 
