@@ -32,7 +32,7 @@ This is the main panel. Selected scene will change all BSM panels. All items hav
 
 ![Scenes_04](https://github.com/user-attachments/assets/d9422e8b-e444-4a24-bf1b-8a53cfe491c8)
 
-At the right of each item there are some buttons.
+At the right of each item there are some buttons:
 
 - The first one (Link icon) is to know if that scene is linked to another (when you create linked scene). When you select one scene that had been used to create another one, you will see that icon. And the scenes that had been linked with will show "Unlink" icon (you can see it in previous image). That is just information, it does nothing else.
 - The second one (Scene icon) will open that scene (like when you switch from one to another on Blender).
@@ -69,7 +69,7 @@ View Layers items will act like Scene items.
 
 ![ViewLayers_03](https://github.com/user-attachments/assets/4a1cedbe-f87c-43f1-b5be-e474bc045789)
 
-At the right of each item there are some buttons.
+At the right of each item there are some buttons:
 
 - The first one (Enable icon) will "Enable" or "Exclude" that View Layer in renders.
 - The second one (View Layer icon) will open that View Layer (like when you switch from one to another on Blender).
@@ -98,22 +98,31 @@ Right down of the list there is "Show View Layer passes" button. Again, this wil
 
 ![Collections_01](https://github.com/user-attachments/assets/23961c68-08c4-42f9-88b6-c6c236e8ef54)
 
-If "Split Objects" had been used, enable View Layers feature anytime you want by pressing "Create View Layers" button. TLR will create a new View Layer for TLR Background, Foreground and Focus collections. They are already adjusted to "affect" and "holdout" each other.
+Here you will see your current collections. It only shows collections, and it does not let users to move them, only rename them. Note that it doesn't matter which collection is selected.
 
-Otherwise, after pressing "Just use View Layers" button TLR will create a new collection, and a new View Layer duplicating the current one. 
-
-(Note that in this tutorial I've used "Split Objects", if not, "TLR" and "TLR - Split Objects" panels will not be visible.
-
-
-View Layers settings now are visible, and we can start working with layers. 
-
-First we have "Create View Layer from collection" (or objects) button. If you select a collection or an object (the clouds for example), this option will create a new View Layer with its name.
+### View Layers Settings
 
 ![Collections_02](https://github.com/user-attachments/assets/d7ab4c15-ccee-44e5-856d-fbaf51c5be86)
 
-Next we have the View Layers list. We can filter TLR layers with "Show only TLR layers" button. All the items have buttons to "Exclude", "Open" and "Remove" ("Open" and "Remove" are only visible if the item is selected).
+At the left of each item you have a "Expand/Collapse" button.
 
-![TLR_Doc_14](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/7952c929-f055-4424-94f7-868501307008)
+At the right of each item there are some buttons (basically the options Outliner offers):
+
+- The first one (Enable icon) will "Enable" or "Disable" that Collection in selected View Layer.
+- Hide in Viewports.
+- Disable in Viewports.
+- Disable in Render.
+- Holdout.
+- Indirect Only.
+
+At the right of the list you will find two buttons:
+
+- Expand all collections.
+- Collapse all collections.
+
+## Extras panel
+
+Here you will find some extra options.
 
 ### Change View Layers order
 
