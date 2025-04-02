@@ -92,11 +92,11 @@ When changing View Layers order, the rest of options will be disabled, until you
 
 ![ViewLayers_05](https://github.com/user-attachments/assets/4692cd9d-a41d-44c8-a212-64874a07d19e)
 
-Right down of the list there is "Show View Layer passes" button. Again, this will change passes on selected View Layer, not current one. You can even change passes for a view layer in other scene by selecting it in Scenes panel.
+Right down of the list there is "Show View Layer passes" button. Again, this will change passes on selected View Layer, not current one. You can even change passes for a view layer in other scene, by selecting it in Scenes panel.
+
+## Collections panel
 
 ![Collections_01](https://github.com/user-attachments/assets/23961c68-08c4-42f9-88b6-c6c236e8ef54)
-
-## View Layers
 
 If "Split Objects" had been used, enable View Layers feature anytime you want by pressing "Create View Layers" button. TLR will create a new View Layer for TLR Background, Foreground and Focus collections. They are already adjusted to "affect" and "holdout" each other.
 
