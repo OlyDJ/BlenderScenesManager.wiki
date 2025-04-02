@@ -8,7 +8,7 @@ BSM is a complete scenes interface replacement for Blender, and the way it works
 
 ![Captura de pantalla 2025-04-01 a las 9 28 35](https://github.com/user-attachments/assets/9f2b4715-8b79-4dde-b096-340e240dd4af)
 
-In BSM panel, press "Start Interface" button, and it will setup your project.
+In BSM panel, press "Start Interface" button, and it will setup your project. Now instead of Start button you will find "Stop Interface" button. You can start and stop BSM whenever you want. It also contains "Re-link" button, which will repair links between BSM and Blender in case something goes wrong (you will see if something is wrong if you find "Re-link" in any item of any list).
 
 ![Captura de pantalla 2025-04-01 a las 9 28 51](https://github.com/user-attachments/assets/b1bfe3e9-7cf5-4f26-8be9-45da0d4c1a5c)
 
@@ -18,21 +18,22 @@ Once BSM is started, it will show Scenes, View Layers, Collections and Extras pa
 
 ![Scenes_01](https://github.com/user-attachments/assets/b44b082f-e47b-4287-b03f-cb7ef11b1d63)
 
-Here you will see your current scenes. You can rename them from here too by double clicking.
+Here you will see your current scenes, and change whatever you want of them.
 
 ![Scenes_02](https://github.com/user-attachments/assets/c8db3c05-64f1-4bf1-a4b8-7e1f7277d2ea)
 
-The header contains the name of selected scene in list. It also has a dot before the name, which will be red if selected scene is current scene in the project. After the name you will find a button with information about Scenes panel (This applies for View Layers and Collections panels too).
+The header contains the name of selected scene in list. It also has a dot before the name, which will be red if selected scene is current scene in the project. This lets users to collapse the panel and focus on other panels while knowing which scene you are changing options. After the name you will find a button with basic information about Scenes panel. This applies for View Layers and Collections panels too.
 
 ![Scenes_03](https://github.com/user-attachments/assets/447cf55e-095b-41be-8782-13b74c3b966e)
 
-This is the main panel. Selected scene will change all BSM panels.
-
-Now I select another collection that contains objects with Geometry Nodes, and "Instances on Points" node in the root of the node tree. 
+This is the main panel. Selected scene will change all BSM panels. All items have the scene icon, but the current one (this way you know which one is opened). You can rename them by double clicking.
 
 ![Scenes_04](https://github.com/user-attachments/assets/d9422e8b-e444-4a24-bf1b-8a53cfe491c8)
 
-You can process any type of object at the same time, TLR will process each object with its own method. But always try to keep your scene organized, is key!
+At the right of each scene there are some buttons.
+The first one (Link icon) is to know if that scene is linked to another (when you create linked scene). When you select one scene that had been used to create another one, you will see that icon. And the scenes that had been linked with will show "Unlink" icon. That is just information, it does nothing else.
+The second one (Scene icon) will open that scene (like when you switch from one to another on Blender).
+The third one (Cancel icon) will remove that scene after confirmation.
 
 ![Scenes_05](https://github.com/user-attachments/assets/32f3335a-fc45-4817-a040-09df4fc9701e)
 
