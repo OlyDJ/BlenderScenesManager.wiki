@@ -88,7 +88,7 @@ At the right of the list you will find buttons to create View Layers (in order):
 - Move View Layer one item down to change View Layers order.
 
 #### NOTE:
-When changing View Layers order, the rest of options will be disabled, until you Apply new order or Restore to old order.
+When changing View Layers order, the rest of options will be disabled, until you Apply new order or Restore order. Depending on the amount of View Layers and their amount of data, this operation can take a while to finish.
 
 ![ViewLayers_05](https://github.com/user-attachments/assets/4692cd9d-a41d-44c8-a212-64874a07d19e)
 
@@ -100,7 +100,7 @@ Right down of the list there is "Show View Layer passes" button. Again, this wil
 
 Here you will see your current collections. It only shows collections, and it does not let users to move them, only rename them. Note that it doesn't matter which collection is selected.
 
-### View Layers Settings
+### Collections Settings
 
 ![Collections_02](https://github.com/user-attachments/assets/d7ab4c15-ccee-44e5-856d-fbaf51c5be86)
 
@@ -124,85 +124,9 @@ At the right of the list you will find two buttons:
 
 Here you will find some extra options.
 
-### Change View Layers order
-
-"Move up" and "Move down" buttons appear under the list ONLY if "Show only TLR layers" is disabled. With them we can change View Layers order (Note that while changing all other options are gone, they will be back after "Applying" or "Cancel" new order).
-
-![TLR_Doc_15](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/ba0736d2-0f61-43fb-9c00-00d40f843a65)
-
-Depending on the amount of layers, and the project size, it can take a while to finish (over 60 secs in this project and computer).
-
-![TLR_Doc_16](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/0cc1a8b5-9861-450c-9a2c-ad795cb21e9c)
-
-### View Layers workflow
-
-Ok! For those of you that are newbies or with low experience: just do not look or interact with Outliner or Properties panels. 
-
-For the rest: remove or stretch those panels to get rid of the collections, objects, passes, etc. options. We don't need them anymore, and they will mess up your head. Believe me, I've been there for 2 weeks (And I created it!!).
-
-Back to the list... When you select an item, the next options will change accordingly. We can set passes for the selected item, without actually changing the current View Layer. 
-
-![TLR_Doc_17](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/898875b0-8fe7-4338-8b33-6268340eef1e)![TLR_Doc_18](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/e875a14c-93d2-4558-8869-7faeacb9b9e4)
-
-All passes settings are here, so the amount of time and system resources to configure an scene is way better.
- 
-![TLR_Doc_19](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/10afe290-a2ad-4465-89b5-74520925bd77)
-
-### View Layers collections
-
-"Show View Layer Collections" will present you a collections list (similar to Outliner) that works exactly as Passes: Select an item in View Layers list, and set its collections options.
-
-![TLR_Doc_20](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/b97b6a60-9113-4344-912b-f2c5acd81971)
-
-There are buttons to "Expand all" and "Collapse all" collections with children.
-
-![TLR_Doc_21](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/60fddafb-0d0d-456a-a1a3-e1aa9b402a56)![TLR_Doc_22](https://github.com/OlyDJ/ThreeLayerRendering/assets/22233240/26e19796-3670-4f5d-a0cd-4468205b83a9)
-
-## Create Composition node
-
-Finally we have "Create Composition node" panel. 
-There are 2 ways to use this feature:
-
-1. Render at least the first image of the animation.
-
-2. Or (in any project, even a new one) select the first image of an EXR sequence you want to compose.
-
-![TLR_Doc_1 5 1_28](https://github.com/user-attachments/assets/38f47cec-fcf7-4d98-93d6-ed10c2730e98)
-
-### Render first image method
+### Create Composition Nodes
 
 Before starting, make sure "OpenEXR MultiLayer" is set as the output format under Output > Output > File Format in Properties:
-
-![OpenEXR-MultiLayer-Highlight](https://github.com/user-attachments/assets/723b489c-3737-4d05-a9a1-98864737d0d5)
-
-Setting a (lossless) compression codec is recommended, but not required.
-
-Once at least the first frame of an animation is rendered, TLR will detect it and enable the "Create Composition node" button. 
-NOTE: Rendered image must have the same layers as your project. And the order is taken from View Layers order.
-
-![TLR_Doc_1 5 1_29](https://github.com/user-attachments/assets/0b39b88e-fd0d-41ea-8dcd-016218f7ade7)
-
-After pressing it, you can select if you want "Light Correction node", "Glare node", "Lens Distortion node", "Tonemap node", "Film Grain node" and/or "Vignette node". Those nodes will be placed at the end, affecting all layers.
-
-![TLR_Doc_28](https://github.com/user-attachments/assets/f3def35a-2a35-442e-b0c3-9b81fbc84064)
-
-Now in Composition Editor you will find a group named as the rendered image.
-
-![TLR_Doc_1 5 1_31](https://github.com/user-attachments/assets/18315cab-0ee6-4bf8-aa68-0298accda499)
-
-All layers and its passes (Diffuse, Glossy, Transmission, including Direct, Indirect and Color) had been mixed to compose the final image. All nodes of each layer are framed, and frames have different colors. Perfect point to start compositing.
-
-![TLR_Doc_1 5 1_32](https://github.com/user-attachments/assets/e6eece33-b989-4d09-9366-6b731c66fdf3)
-
-Effect nodes have some basic settings (there will be more Effect nodes in future releases).
-
-![TLR_Doc_29](https://github.com/user-attachments/assets/f2f07459-4928-47ac-911b-e76bb21e62fa)
-
-TLR will mix all passes (Direct, Indirect and Color) of Diffuse, Glossy and Transmission, as well as Emission and Environment of each layer if they exists.
-
-![TLR_Doc_30](https://github.com/user-attachments/assets/78d3c8c1-709a-44eb-a28a-96b2be2a0866)
-
-### Select EXR image method
 
 On any project, even a new one, select first EXR image of the sequence you want to compose in "Composition Node" panel.
 
