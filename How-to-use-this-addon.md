@@ -87,6 +87,9 @@ At the right of the list you will find buttons to create View Layers (in order):
 - Move View Layer one item up.
 - Move View Layer one item down.
 
+#### NOTE:
+
+
 ![ViewLayers_05](https://github.com/user-attachments/assets/4692cd9d-a41d-44c8-a212-64874a07d19e)
 
 Just a moment after enabling Culling you will get smooth Blender interface (Depending on the project size, of course).
