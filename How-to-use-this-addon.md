@@ -31,13 +31,21 @@ This is the main panel. Selected scene will change all BSM panels. All items hav
 ![Scenes_04](https://github.com/user-attachments/assets/d9422e8b-e444-4a24-bf1b-8a53cfe491c8)
 
 At the right of each scene there are some buttons.
-The first one (Link icon) is to know if that scene is linked to another (when you create linked scene). When you select one scene that had been used to create another one, you will see that icon. And the scenes that had been linked with will show "Unlink" icon. That is just information, it does nothing else.
+
+The first one (Link icon) is to know if that scene is linked to another (when you create linked scene). When you select one scene that had been used to create another one, you will see that icon. And the scenes that had been linked with will show "Unlink" icon (you can see it in previous image). That is just information, it does nothing else.
+
 The second one (Scene icon) will open that scene (like when you switch from one to another on Blender).
+
 The third one (Cancel icon) will remove that scene after confirmation.
 
 ![Scenes_05](https://github.com/user-attachments/assets/32f3335a-fc45-4817-a040-09df4fc9701e)
 
-On the first "Split Objects" process, you will see some new panels (Split, Foreground, Focus and Culling settings). 
+At the right of the list you will find buttons to create scenes (in order):
+
+- Create new scene.
+- Create new scene with selected scene settings (selected scene, not current scene).
+- Create new linked scene with selected scene (selected scene, not current scene).
+- Create new full scene from selected scene (selected scene, not current scene).
 
 This is basically what is happening right now:
 
