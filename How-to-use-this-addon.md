@@ -1,10 +1,14 @@
 # Blender Scenes Manager tutorial
 
-You must select Focus object and camera (or leave it blank and active camera will be used instead), if you are going to split objects. After splitting, you will be able to use View Layers interface. Otherwise press "Just use View Layers" button (Note that you will not be able to Split Objects later).
+## Essential information
+
+BSM is a complete scenes interface replacement for Blender, and the way it works is completely different. As a Blender user, you are going to look at Outliner and Properties panels for any change you want to do. So my recommendation is to get rid of those panels, because you instinctively will look at them until you familiarize with BSM interface. The fact that you need to open the scene/view layer to change what you want 
+
+## Starting BSM interface
 
 ![Captura de pantalla 2025-04-01 a las 9 28 35](https://github.com/user-attachments/assets/9f2b4715-8b79-4dde-b096-340e240dd4af)
 
-## Starting BSM interface
+In BSM panel, press "Start Interface" button, and it will setup your project.
 
 ![Captura de pantalla 2025-04-01 a las 9 28 51](https://github.com/user-attachments/assets/b1bfe3e9-7cf5-4f26-8be9-45da0d4c1a5c)
 
@@ -14,15 +18,15 @@ Once BSM is started, it will show Scenes, View Layers, Collections and Extras pa
 
 ![Scenes_01](https://github.com/user-attachments/assets/b44b082f-e47b-4287-b03f-cb7ef11b1d63)
 
-"Clean unused data" does exactly that. For objects with Geometry Nodes, and with Instances On Points node/s in the root of the node tree, use Smart Geo Nodes option (Instead of deleting geometry, it will prevent to create that instances)
+Here you will see your current scenes. You can rename them from here too by double clicking.
 
 ![Scenes_02](https://github.com/user-attachments/assets/c8db3c05-64f1-4bf1-a4b8-7e1f7277d2ea)
 
-Now select the objects or a collection you want to split (for this example I will choose a collection), and press "Process selected collection".
+The header contains the name of selected scene in list. It also has a dot before the name, which will be red if selected scene is current scene in the project. After the name you will find a button with information about Scenes panel (This applies for View Layers and Collections panels too).
 
 ![Scenes_03](https://github.com/user-attachments/assets/447cf55e-095b-41be-8782-13b74c3b966e)
 
-As you can see, selected collection had been disabled, and TLR has created a new collection. Inside of it, there are 4 objects (TLR internal objects) and 3 collections (Background, Focus and Foreground). Inside all of them, we find the selected collection.
+This is the main panel. Selected scene will change all BSM panels.
 
 Now I select another collection that contains objects with Geometry Nodes, and "Instances on Points" node in the root of the node tree. 
 
