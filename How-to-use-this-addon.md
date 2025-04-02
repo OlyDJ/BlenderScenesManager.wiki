@@ -84,17 +84,15 @@ At the right of the list you will find buttons to create View Layers (in order):
     - New view layer with selected View Layer settings (selected View Layer, not current View Layer).
     - Blank view layer, with all collections disabled.
     - New from object/collection, which will be named as the first selected object or collection. Also gives the option to set those objects/collections as Holdout or Indirect Only.
-- Move View Layer one item up.
-- Move View Layer one item down.
+- Move View Layer one item up to change View Layers order.
+- Move View Layer one item down to change View Layers order.
 
 #### NOTE:
-
+When changing View Layers order, the rest of options will be disabled, until you Apply new order or Restore to old order.
 
 ![ViewLayers_05](https://github.com/user-attachments/assets/4692cd9d-a41d-44c8-a212-64874a07d19e)
 
-Just a moment after enabling Culling you will get smooth Blender interface (Depending on the project size, of course).
-
-We can now adjust the camera side width, the front side width, the location and the scale of the mask. And again, fully animatable, so if Camera and Focus are animated, Background and Foreground areas will change.
+Right down of the list there is "Show View Layer passes" button. Again, this will change passes on selected View Layer, not current one. You can even change passes for a view layer in other scene by selecting it in Scenes panel.
 
 ![Collections_01](https://github.com/user-attachments/assets/23961c68-08c4-42f9-88b6-c6c236e8ef54)
 
