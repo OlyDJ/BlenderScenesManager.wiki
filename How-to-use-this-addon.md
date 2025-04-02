@@ -8,7 +8,7 @@ BSM is a complete scenes interface replacement for Blender, and the way it works
 
 ![Captura de pantalla 2025-04-01 a las 9 28 35](https://github.com/user-attachments/assets/9f2b4715-8b79-4dde-b096-340e240dd4af)
 
-In BSM panel, press "Start Interface" button, and it will setup your project. Now instead of Start button you will find "Stop Interface" button. You can start and stop BSM whenever you want. It also contains "Re-link" button, which will repair links between BSM and Blender in case something goes wrong (you will see if something is wrong if you find "Re-link" in any item of any list).
+In BSM panel, press "Start Interface" button, and it will setup your project. Then instead of Start button you will find "Stop Interface" button. You can start and stop BSM whenever you want. It also contains "Re-link" button, which will repair links between BSM and Blender in case something goes wrong (you will see if something is wrong if you find "Re-link" in any item of any list).
 
 ![Captura de pantalla 2025-04-01 a las 9 28 51](https://github.com/user-attachments/assets/b1bfe3e9-7cf5-4f26-8be9-45da0d4c1a5c)
 
@@ -32,11 +32,9 @@ This is the main panel. Selected scene will change all BSM panels. All items hav
 
 At the right of each scene there are some buttons.
 
-The first one (Link icon) is to know if that scene is linked to another (when you create linked scene). When you select one scene that had been used to create another one, you will see that icon. And the scenes that had been linked with will show "Unlink" icon (you can see it in previous image). That is just information, it does nothing else.
-
-The second one (Scene icon) will open that scene (like when you switch from one to another on Blender).
-
-The third one (Cancel icon) will remove that scene after confirmation.
+- The first one (Link icon) is to know if that scene is linked to another (when you create linked scene). When you select one scene that had been used to create another one, you will see that icon. And the scenes that had been linked with will show "Unlink" icon (you can see it in previous image). That is just information, it does nothing else.
+- The second one (Scene icon) will open that scene (like when you switch from one to another on Blender).
+- The third one (Cancel icon) will remove that scene after confirmation.
 
 ![Scenes_05](https://github.com/user-attachments/assets/32f3335a-fc45-4817-a040-09df4fc9701e)
 
