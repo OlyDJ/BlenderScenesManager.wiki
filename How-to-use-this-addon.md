@@ -45,11 +45,9 @@ At the right of the list you will find buttons to create scenes (in order):
 - Create new linked scene with selected scene (selected scene, not current scene).
 - Create new full scene from selected scene (selected scene, not current scene).
 
-This is basically what is happening right now:
-
 ![Scenes_06](https://github.com/user-attachments/assets/1cee7df3-7cb5-476e-b2f5-c13faf039c9c)
 
-We have a camera (Red), a focus object (Blue), a foreground (Green) and a background (Purple). The foreground is connected to the camera and to the focus, so it will grown or screw based on the distance between them along the animation.
+At the bottom you will find "Show Scene Properties" button, which will show all Scenes related properties. Those properties will be for selected scene, not current one. Instead of buttons in the left side (like Blender), they are placed in tabs under "Show Scene Properties".
 
 ![Scenes_07](https://github.com/user-attachments/assets/9d08b011-d6c8-44f6-b237-1407522c8409)
 
