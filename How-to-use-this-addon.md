@@ -2,7 +2,7 @@
 
 ## Essential information
 
-BSM is a complete scenes interface replacement for Blender, and the way it works is completely different. As a Blender user, you are going to look at Outliner and Properties panels for any change you want to do. So my recommendation is to get rid of those panels, because you instinctively will look at them until you familiarize with BSM interface. The fact that you need to open the scene/view layer to change what you want 
+BSM is a complete scenes interface replacement for Blender, and the way it works is completely different. As a Blender user, you are going to look at Outliner and Properties panels for any change you want to do. So my recommendation is to get rid of those panels, because you instinctively will look at them until you familiarize with BSM interface. The fact that you need to open the scene/view layer to change what you want leads to always look to Outliner and Properties, so get rid of them, or do not look at them. You only need Outliner in order to organize collections and objects. And you only need Properties to change object properties.
 
 ## Starting BSM interface
 
@@ -30,6 +30,8 @@ This is the main panel. Selected scene will change all BSM panels. All items hav
 
 ![Scenes_04](https://github.com/user-attachments/assets/d9422e8b-e444-4a24-bf1b-8a53cfe491c8)
 
+### Scene Settings
+
 At the right of each scene there are some buttons.
 
 - The first one (Link icon) is to know if that scene is linked to another (when you create linked scene). When you select one scene that had been used to create another one, you will see that icon. And the scenes that had been linked with will show "Unlink" icon (you can see it in previous image). That is just information, it does nothing else.
@@ -51,13 +53,12 @@ At the bottom you will find "Show Scene Properties" button, which will show all 
 
 ![Scenes_07](https://github.com/user-attachments/assets/9d08b011-d6c8-44f6-b237-1407522c8409)
 
-## View Layers panel
+Almost everything is interactive with selected scene, but some. "Rigid Body" and "Custom Properties" of Scenes Properties, as well as "Custom Properties" of World Properties will need to switch to selected scene before any change. You will find a button to switch to it if necessary. 
 
-Use this option in case of wrong domain (Geometry Nodes objects are not affected by this option). Select an object that had been already process, and you will be able to change its domain type.
+## View Layers panel
 
 ![ViewLayers_01](https://github.com/user-attachments/assets/7a0d533b-3b0c-4683-a63d-37a2cc1bfd41)
 
-### Foreground Settings
 
 We can scale "Foreground Width" area to fit our needs on each camera by animating this setting. There is a internal object placed 50m under the camera (Mask_Foreground), TLR detects our processed objects with it. If one of them has 60m, it could interfere and the split would be wrong. Use "Location Z" option if you see wrong behavior on Foreground/Background areas. 
 
