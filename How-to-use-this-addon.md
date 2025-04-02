@@ -28,9 +28,9 @@ The header contains the name of selected scene in list. It also has a dot before
 
 This is the main panel. Selected scene will change all BSM panels. All items have the scene icon, but the current one (this way you know which one is opened). You can rename them by double clicking.
 
-![Scenes_04](https://github.com/user-attachments/assets/d9422e8b-e444-4a24-bf1b-8a53cfe491c8)
-
 ### Scene Settings
+
+![Scenes_04](https://github.com/user-attachments/assets/d9422e8b-e444-4a24-bf1b-8a53cfe491c8)
 
 At the right of each scene there are some buttons.
 
@@ -59,12 +59,11 @@ Almost everything is interactive with selected scene, but some. "Rigid Body" and
 
 ![ViewLayers_01](https://github.com/user-attachments/assets/7a0d533b-3b0c-4683-a63d-37a2cc1bfd41)
 
+Here you will see your current view layers, and change whatever you want of them.
 
-We can scale "Foreground Width" area to fit our needs on each camera by animating this setting. There is a internal object placed 50m under the camera (Mask_Foreground), TLR detects our processed objects with it. If one of them has 60m, it could interfere and the split would be wrong. Use "Location Z" option if you see wrong behavior on Foreground/Background areas. 
+### View Layers Settings
 
 ![ViewLayers_02](https://github.com/user-attachments/assets/7990755d-26f1-4d3a-8cd6-aa0147f8dc3a)
-
-### Focus Settings
 
 Change Focus location X and Y, and scale X and Y. Both Z values have same purpose as in Foreground Settings. This options are animatable too, so we can adapt Focus on each camera. 
 
