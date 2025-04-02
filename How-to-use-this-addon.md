@@ -63,15 +63,17 @@ Here you will see your current view layers, and change whatever you want of them
 
 ![ViewLayers_02](https://github.com/user-attachments/assets/7990755d-26f1-4d3a-8cd6-aa0147f8dc3a)
 
+View Layers items will act like Scene items.
+
+### View Layers Settings
+
+![ViewLayers_03](https://github.com/user-attachments/assets/4a1cedbe-f87c-43f1-b5be-e474bc045789)
+
 At the right of each item there are some buttons.
 
 - The first one (Enable icon) will "Enable" or "Exclude" that View Layer in renders.
 - The second one (View Layer icon) will open that View Layer (like when you switch from one to another on Blender).
 - The third one (Cancel icon) will remove that View Layer, after confirmation.
-
-### View Layers Settings
-
-![ViewLayers_03](https://github.com/user-attachments/assets/4a1cedbe-f87c-43f1-b5be-e474bc045789)
 
 This is the scene without Culling:
 
