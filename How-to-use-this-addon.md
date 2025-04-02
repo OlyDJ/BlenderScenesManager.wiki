@@ -32,11 +32,11 @@ This is the main panel. Selected scene will change all BSM panels. All items hav
 
 ![Scenes_04](https://github.com/user-attachments/assets/d9422e8b-e444-4a24-bf1b-8a53cfe491c8)
 
-At the right of each scene there are some buttons.
+At the right of each item there are some buttons.
 
 - The first one (Link icon) is to know if that scene is linked to another (when you create linked scene). When you select one scene that had been used to create another one, you will see that icon. And the scenes that had been linked with will show "Unlink" icon (you can see it in previous image). That is just information, it does nothing else.
 - The second one (Scene icon) will open that scene (like when you switch from one to another on Blender).
-- The third one (Cancel icon) will remove that scene after confirmation.
+- The third one (Cancel icon) will remove that scene, after confirmation.
 
 ![Scenes_05](https://github.com/user-attachments/assets/32f3335a-fc45-4817-a040-09df4fc9701e)
 
@@ -61,15 +61,17 @@ Almost everything is interactive with selected scene, but some. "Rigid Body" and
 
 Here you will see your current view layers, and change whatever you want of them.
 
-### View Layers Settings
-
 ![ViewLayers_02](https://github.com/user-attachments/assets/7990755d-26f1-4d3a-8cd6-aa0147f8dc3a)
 
-Change Focus location X and Y, and scale X and Y. Both Z values have same purpose as in Foreground Settings. This options are animatable too, so we can adapt Focus on each camera. 
+At the right of each item there are some buttons.
+
+- The first one (Enable icon) will "Enable" or "Exclude" that View Layer in renders.
+- The second one (View Layer icon) will open that View Layer (like when you switch from one to another on Blender).
+- The third one (Cancel icon) will remove that View Layer, after confirmation.
+
+### View Layers Settings
 
 ![ViewLayers_03](https://github.com/user-attachments/assets/4a1cedbe-f87c-43f1-b5be-e474bc045789)
-
-### Culling Settings
 
 This is the scene without Culling:
 
