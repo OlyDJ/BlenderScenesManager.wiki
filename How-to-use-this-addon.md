@@ -131,23 +131,53 @@ Here you will find some extra options: my new Camera Culling system, EXR Auto Co
 
 ### Camera Culling
 
+This system uses Geometry Nodes. I like to use it on big projects, where the amount of faces in the scene makes blender to freeze while loading all data for each property change, current frame change, etc. It updates automatically based on Active Camera, and it is linked to its options. This means that you can change "Resolution", "Focal Length" and "Clip End" and everything will be updated. All options are animatable.
+
 ![Captura de pantalla 2025-04-04 a las 17 01 50](https://github.com/user-attachments/assets/a1ca0213-12e9-42de-bf5b-23f015e46370)
 
-First of all enable it.
+First of all enable it. An empty list is showed, with "Add objects" button at the bottom.
 
 ![Captura de pantalla 2025-04-04 a las 17 01 56](https://github.com/user-attachments/assets/33f49b7d-3bd3-4ec1-b348-3ad69b50b7fb)
 
-An empty lists is showed, with "Add objects" button at the bottom. For this example I've used a cube, an sphere, suzanne and a plane (all of them "out of the box", no changes at all). Note that the plane only contains 1 face.
+For this example I've used a cube, an sphere, suzanne and a plane (all of them "out of the box", no changes at all). Note that the plane only contains 1 face. Now you can select objects (Geometry Nodes compatible) or collections (or both), and press "Add objects".
 
 ![Captura de pantalla 2025-04-04 a las 17 02 24](https://github.com/user-attachments/assets/2f3b1aa9-0afe-47ef-90bc-0a92ea1674ca)
 
-Now you can select objects (Geometry Nodes compatible) or collections (or both), and press "Add objects".
+When an object is added, more options will be available at the bottom.
 
+#### Objects Settings
+
+![CC_Settings_1](https://github.com/user-attachments/assets/c6c50f7e-56e8-41e5-bb0d-46f0355b69fc)
+
+- Subdivide Mesh. 0 by default, it is useful for objects with low resolution (like the single face plane).
+- Subdivision Surface. 0 by default, it is useful to get rid of sharp edges (depending on Subdivide Mesh value).
+- Shade Smooth. False by default, I needed for some situations, so here it is.
+
+#### Camera Settings
+
+![Captura de pantalla 2025-04-04 a las 23 41 10 copy](https://github.com/user-attachments/assets/a6032a16-d492-4047-bb61-8033587330b3)
+
+- Show Camera guide. Useful for setup the scene.
+- Root X Scale. The X scale of the camera side.
+- Root Y Scale. The Y scale of the camera side.
+- Tail X Scale. The X scale of the other side.
+- Tail X Scale. The Y scale of the other side.
+- Distance. Max view distance (already linked to "Clip End" camera property) 
+
+![Captura de pantalla 2025-04-04 a las 17 04 28](https://github.com/user-attachments/assets/61500f63-2418-4656-a045-0187aeba8c5a)
+
+With this options you can setup the crop size accordingly to your needs along your scene.
+
+![Captura de pantalla 2025-04-04 a las 17 05 35](https://github.com/user-attachments/assets/b96e201a-be99-4264-82f9-1d51ddc840a2)
 
 ### Create Composition Nodes
 
+![Captura de pantalla 2025-04-04 a las 17 06 40](https://github.com/user-attachments/assets/8a324d01-5fcf-468b-a592-0279ae490fad)
 
 Before starting, make sure "OpenEXR MultiLayer" is set as the output format under Output > Output > File Format in Properties. And of course you can only load OpenEXR MultiLayer files. On any project, even a new one, select first EXR image of the sequence you want to compose in "Composition Node" panel.
+
+
+
 
 ![TLR_Doc_1 5 1_35](https://github.com/user-attachments/assets/80fd8124-5222-4b51-aa65-a090593b7c78)
 
