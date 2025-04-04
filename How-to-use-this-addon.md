@@ -10,7 +10,7 @@ BSM is a complete scenes interface replacement for Blender, and the way it works
 
 In BSM panel, press "Start Interface" button, and it will setup your project. Then instead of Start button you will find "Stop Interface" button. You can start and stop BSM whenever you want. It also contains "Re-link" button, which will repair links between BSM and Blender in case something goes wrong (you will see if something is wrong if you find "Re-link" in any item of any list).
 
-![Captura de pantalla 2025-04-01 a las 9 28 51](https://github.com/user-attachments/assets/b1bfe3e9-7cf5-4f26-8be9-45da0d4c1a5c)
+![Captura de pantalla 2025-04-01 a las 9 28 51](https://github.com/user-attachments/assets/c8c7889b-73bc-44fa-b913-502d5144650b)
 
 Once BSM is started, it will show Scenes, View Layers, Collections and Extras panels.
 
@@ -47,7 +47,7 @@ At the right of the list you will find buttons to create scenes (in order):
 - Create new linked scene with selected scene (selected scene, not current scene).
 - Create new full scene from selected scene (selected scene, not current scene).
 
-![Scenes_06](https://github.com/user-attachments/assets/1cee7df3-7cb5-476e-b2f5-c13faf039c9c)
+![Scenes_06 copy](https://github.com/user-attachments/assets/8161cdd7-60b8-476c-b3d7-50250326e36c)
 
 At the bottom you will find "Show Scene Properties" button, which will show all Scenes related properties. Those properties will be for selected scene, not current one. Instead of buttons in the left side (like Blender), they are placed in tabs under "Show Scene Properties".
 
@@ -59,7 +59,7 @@ Almost everything is interactive with selected scene, but some. "Rigid Body" and
 
 ![ViewLayers_01](https://github.com/user-attachments/assets/7a0d533b-3b0c-4683-a63d-37a2cc1bfd41)
 
-Here you will see your current view layers, and change whatever you want of them.
+Here you will see your current view layers, and you can change whatever you want of them.
 
 ![ViewLayers_02](https://github.com/user-attachments/assets/7990755d-26f1-4d3a-8cd6-aa0147f8dc3a)
 
@@ -126,7 +126,7 @@ Here you will find some extra options.
 
 ### Create Composition Nodes
 
-Before starting, make sure "OpenEXR MultiLayer" is set as the output format under Output > Output > File Format in Properties:
+Before starting, make sure "OpenEXR MultiLayer" is set as the output format under Output > Output > File Format in Properties.
 
 On any project, even a new one, select first EXR image of the sequence you want to compose in "Composition Node" panel.
 
