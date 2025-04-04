@@ -91,7 +91,7 @@ At the right of the list you will find buttons to create View Layers (in order):
 
 Right down of the list there is "Show View Layer passes" button. Again, this will change passes on selected View Layer, not current one. You can even change passes for a view layer in other scene, by selecting it in Scenes panel.
 
-#### Change View Layers order:
+#### Change View Layers order
 
 ![Captura de pantalla 2025-04-01 a las 9 47 02](https://github.com/user-attachments/assets/c61b8620-ff5f-4a58-9402-16ab340191a6)
 
