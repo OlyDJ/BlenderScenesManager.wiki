@@ -14,7 +14,7 @@ In BSM panel, press "Start Interface" button, and it will setup your project. Th
 
 Once BSM is started, it will show Scenes, View Layers, Collections and Extras panels.
 
-## Scenes Panel
+## Scenes panel
 
 ![Scenes_01](https://github.com/user-attachments/assets/b44b082f-e47b-4287-b03f-cb7ef11b1d63)
 
