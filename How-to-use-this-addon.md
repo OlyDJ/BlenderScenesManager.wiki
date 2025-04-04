@@ -176,33 +176,37 @@ With this options you can setup the crop size accordingly to your needs along yo
 
 Before starting, make sure "OpenEXR MultiLayer" is set as the output format under Output > Output > File Format in Properties. And of course you can only load OpenEXR MultiLayer files. On any project, even a new one, select first EXR image of the sequence you want to compose in "Composition Node" panel.
 
+![Captura de pantalla 2025-04-04 a las 17 10 21](https://github.com/user-attachments/assets/e44af550-a678-4632-a6df-0bb93f45c3aa)
 
+All layers will be shown in the list. NOTE: if there are no layers in the list, just move the cursor over the panel, and it will refresh it.
 
-
-![TLR_Doc_1 5 1_35](https://github.com/user-attachments/assets/80fd8124-5222-4b51-aa65-a090593b7c78)
+![Captura de pantalla 2025-04-04 a las 17 10 42](https://github.com/user-attachments/assets/b1d9bfa3-6ff1-4788-96a2-afd4490bc819)
 
 You can change the order if you want.
 
-![TLR_Doc_1 5 1_36](https://github.com/user-attachments/assets/8331ea81-fef7-41c1-83c0-a9c4fdece63b)
+![Captura de pantalla 2025-04-04 a las 17 10 48](https://github.com/user-attachments/assets/32182895-5077-4ad9-803e-e16ef014702a)
 
-Press "Create Composition node" button, and select if you want "Light Correction node", "Glare node", "Lens Distortion node", "Tonemap node", "Film Grain node" and/or "Vignette node". Those nodes will be placed at the end, affecting all layers.
+Press "Create Composition node" button, and select the effects you want. Those nodes will be placed at the end, affecting all layers.
 
-![TLR_Doc_28](https://github.com/user-attachments/assets/f3def35a-2a35-442e-b0c3-9b81fbc84064)
+![Captura de pantalla 2025-04-04 a las 17 12 31](https://github.com/user-attachments/assets/63e4cc39-b892-4950-a826-e468d9a1488d)
 
-Now in Composition Editor you will find a group named as the rendered image. All layers and its passes (Diffuse, Glossy, Transmission, Volume, including Direct, Indirect and Color) had been mixed to compose the final image. All nodes of each layer are framed, and frames have different colors. Perfect point to start compositing.
+Now in Composition Editor you will find a group named as the rendered image. All layers and its passes (Diffuse, Glossy, Transmission, Volume, including Direct, Indirect and Color) had been mixed to compose the final image. All nodes of each layer are framed, and frames have different colors. Perfect point to start compositing. 
 
-![TLR_Doc_1 5 1_38](https://github.com/user-attachments/assets/82ce38f1-200c-4b4d-927f-babc1ba17e70)
+### Add-on Settings
 
-Effect nodes have some basic settings (there will be more Effect nodes in future releases).
+![Captura de pantalla 2025-04-04 a las 17 13 58](https://github.com/user-attachments/assets/938804f4-5420-4be1-b9cf-41d780f59a3b)
 
-![TLR_Doc_29](https://github.com/user-attachments/assets/f2f07459-4928-47ac-911b-e76bb21e62fa)
+You can change BSM label in N-Side panel, useful if you have a lot of enabled add-ons.
 
-TLR will mix all passes (Direct, Indirect and Color) of Diffuse, Glossy and Transmission, as well as Emission and Environment of each layer if they exists.
+![Captura de pantalla 2025-04-04 a las 17 14 09](https://github.com/user-attachments/assets/37e85388-9421-4a27-858f-77d9aa13768a)
 
-![TLR_Doc_30](https://github.com/user-attachments/assets/55042ada-2c72-45d4-8b13-b44656bc87d1)
+### Documentation Links
 
-Thats all!
+![Captura de pantalla 2025-04-04 a las 17 14 17](https://github.com/user-attachments/assets/072e6ed9-6c54-4bfb-b508-8bef009a987b)
+
+Here you have some tutorials and BSM Documentation links. 
 
 
+That's all!
 
 
