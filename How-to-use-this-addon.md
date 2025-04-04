@@ -87,12 +87,15 @@ At the right of the list you will find buttons to create View Layers (in order):
 - Move View Layer one item up to change View Layers order.
 - Move View Layer one item down to change View Layers order.
 
-#### NOTE:
-When changing View Layers order, the rest of options will be disabled, until you Apply new order or Restore order. Depending on the amount of View Layers and their amount of data, this operation can take a while to finish.
-
 ![ViewLayers_05](https://github.com/user-attachments/assets/4692cd9d-a41d-44c8-a212-64874a07d19e)
 
 Right down of the list there is "Show View Layer passes" button. Again, this will change passes on selected View Layer, not current one. You can even change passes for a view layer in other scene, by selecting it in Scenes panel.
+
+#### Change View Layers order:
+
+![Captura de pantalla 2025-04-01 a las 9 47 02](https://github.com/user-attachments/assets/c61b8620-ff5f-4a58-9402-16ab340191a6)
+
+Just press Up or Down buttons to organize your View Layers, and press "Change order" button to apply it. When changing View Layers order, the rest of options will be disabled, until you Apply new order or Restore order. Depending on the amount of View Layers and their amount of data, this operation can take a while to finish.
 
 ## Collections panel
 
@@ -122,13 +125,29 @@ At the right of the list you will find two buttons:
 
 ## Extras panel
 
-Here you will find some extra options.
+![Captura de pantalla 2025-04-04 a las 17 01 43](https://github.com/user-attachments/assets/e9700f5a-8e31-4c20-95ec-785db9be5fdc)
+
+Here you will find some extra options: my new Camera Culling system, EXR Auto Composition Nodes, Panel add-on rename and Documentation links.
+
+### Camera Culling
+
+![Captura de pantalla 2025-04-04 a las 17 01 50](https://github.com/user-attachments/assets/a1ca0213-12e9-42de-bf5b-23f015e46370)
+
+First of all enable it.
+
+![Captura de pantalla 2025-04-04 a las 17 01 56](https://github.com/user-attachments/assets/33f49b7d-3bd3-4ec1-b348-3ad69b50b7fb)
+
+An empty lists is showed, with "Add objects" button at the bottom. For this example I've used a cube, an sphere, suzanne and a plane (all of them "out of the box", no changes at all). Note that the plane only contains 1 face.
+
+![Captura de pantalla 2025-04-04 a las 17 02 24](https://github.com/user-attachments/assets/2f3b1aa9-0afe-47ef-90bc-0a92ea1674ca)
+
+Now you can select objects (Geometry Nodes compatible) or collections (or both), and press "Add objects".
+
 
 ### Create Composition Nodes
 
-Before starting, make sure "OpenEXR MultiLayer" is set as the output format under Output > Output > File Format in Properties.
 
-On any project, even a new one, select first EXR image of the sequence you want to compose in "Composition Node" panel.
+Before starting, make sure "OpenEXR MultiLayer" is set as the output format under Output > Output > File Format in Properties. And of course you can only load OpenEXR MultiLayer files. On any project, even a new one, select first EXR image of the sequence you want to compose in "Composition Node" panel.
 
 ![TLR_Doc_1 5 1_35](https://github.com/user-attachments/assets/80fd8124-5222-4b51-aa65-a090593b7c78)
 
