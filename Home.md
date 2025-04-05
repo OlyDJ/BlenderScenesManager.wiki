@@ -23,7 +23,7 @@ Support for Blender 4 +
 
 Enjoy it!!!
 
-## Links:
+## Links
 
 BlenderMarket: [https://blendermarket.com/products/three-layer-rendering](https://blendermarket.com/products/three-layer-rendering)
 
