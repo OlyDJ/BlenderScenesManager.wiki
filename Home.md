@@ -1,4 +1,4 @@
-## Blender Scenes Manager - Blender Add-on
+# Blender Scenes Manager - Blender Add-on
 
 ![LOGO_1080 copy](https://github.com/user-attachments/assets/e9073797-1060-4e3a-bde9-4046c1ed77cc)
 
@@ -10,7 +10,7 @@ For instance, you can change View Layer 2 Passes from View Layer 1. Even change 
 
 Native Blender interface is based on current active scene/view layer/collection. When you need to change anything in other one, you must open it before. This leads Blender to remove and load new data on each change (worst on big projects). While it is robust, Blender interface is not something that gets updates frequently.
 
-### Features
+## Features
 
 Support for Blender 4 +
 - Interface to switch between Scenes and its options directly, without actually change the active Scene (which is time and resource saving).
