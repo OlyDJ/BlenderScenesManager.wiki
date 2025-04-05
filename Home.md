@@ -1,5 +1,7 @@
 ## Blender Scenes Manager - Blender Add-on
 
+![LOGO_1080 copy](https://github.com/user-attachments/assets/e9073797-1060-4e3a-bde9-4046c1ed77cc)
+
 Complete new interface to manage every aspect about Scenes, View Layers and Collections.
 
 While in Blender you must open whatever Scene/View Layer to change anything, BSM lets users to get rid of open anything. Speed up your workflow like never before, as well as save a lot of system resources. No need to switch between Scenes or View Layers, and all related settings unified.
