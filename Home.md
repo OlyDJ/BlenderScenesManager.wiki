@@ -25,11 +25,11 @@ Enjoy it!!!
 
 ## Links
 
-BlenderMarket: [https://blendermarket.com/products/three-layer-rendering](https://blendermarket.com/products/three-layer-rendering)
+BlenderMarket: [https://blendermarket.com/products/blender-scenes-manager](https://blendermarket.com/products/blender-scenes-manager)
 
-Gumroad: [https://oliviercrespo.gumroad.com/l/ThreeLayerRendering](https://oliviercrespo.gumroad.com/l/ThreeLayerRendering)
+Gumroad: SOON
 
-Video Tutorial: https://youtu.be/FECkV_0sAl4
+Video Tutorial: SOON
 
 Short Tutorial - Change View Layers order: https://youtube.com/shorts/Uw2lM0B-03M?feature=share
 
