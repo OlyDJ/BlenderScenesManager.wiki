@@ -1,5 +1,27 @@
 # Blender Scenes Manager
 
+
+### v1.1.1
+
+- Fixed: 2 operators descriptions syntax error.
+
+---------------
+
+### v1.1.0
+
+- Added: Blender 5.1 Compatibility.
+- Fixed: 2 operators descriptions syntax error.
+
+---------------
+
+### v1.0.4
+
+- Added Blender 5+ compatibility.
+- Fixed Blender 4.5 bugs related to nodes.
+- Fixed random Blender crash when starts rendering
+
+---------------
+
 ### v1.0.3
 
 - Added Blender 4.5+ compatibility.
